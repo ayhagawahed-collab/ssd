@@ -1,0 +1,150 @@
+ body div{
+
+      display: flex ;
+      align-items: center;
+      text-decoration:none;
+      border-radius: 15px;
+      font-family: Arial;
+      padding: 10px;
+      margin: 0px;
+     
+    
+    }
+    .ll{
+
+      background-color:aqua;
+    }
+   .links a:hover{
+      color: brown;
+      background-color: rgb(21, 227, 230);
+
+    }
+.ss{margin: 0px;
+padding: 0px;}
+.links a{
+color: rgb(0, 6, 11);
+text-decoration:none;
+border-radius: 15px;
+   
+}
+.links a{
+  padding:5px 15px;
+}
+.links button{
+  background-color: crimson;
+  color: black;
+  border: none;
+  border-radius: 15px;
+   padding:5px 15px;
+}
+.links button:hover{
+  background-color: rgb(235, 71, 71);
+ 
+  
+}
+.page{
+ display: flex ;
+
+margin: 0px;
+padding: 5px 15px;
+}
+.mk{
+  color: deeppink;
+  font-size: 50px;
+}
+.hero {
+    text-align: center;
+    padding: 50px;
+}
+
+.hero h2 {
+    font-size: 40px;
+    color: #007bff;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #333;
+}
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f4f4f4;
+    width: 100%;
+}
+
+
+nav {
+    background: #ad0808;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: rgb(14, 241, 249);
+}
+
+
+header {
+    background: #f05555;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    
+}
+
+
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+table, th, td {
+    border: 1px solid rgb(249, 72, 72);
+}
+
+th {
+    background: #ff0d96;
+    color: white;
+}
+
+
+form {
+    width: 100%;
+    margin: auto;
+}
+
+input, textarea ,main{
+    width: 100%;
+    margin: 5px 0;
+    padding: 8px;
+     
+    
+}
+
+
+footer {
+    text-align: center;
+    background: #f05555;
+    color: white;
+    padding: 10px;
+}
+select{
+   padding: 10px;
+    width: 100%;
+    margin: 5px 0;
+    color: #150dff;
+}
+fieldset{
+
+
+  background-color:  rgb(61, 187, 255);
+}
