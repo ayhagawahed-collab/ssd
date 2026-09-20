@@ -1,0 +1,303 @@
+* {
+    margin: 0;
+    padding: 0;
+
+  
+}
+
+.header{
+   position: fixed;
+  width: 100%;
+  display: flex;
+  justify-content: space-between; 
+  align-content: center;
+  align-items: center; 
+  padding: 10px 50px; 
+  background-color: #fff; 
+  z-index: 1000;
+}
+.linkat {
+display: flex;
+gap:40px;
+margin-right: 120px;
+ 
+}
+.h22{
+  
+    padding-top: 90px;
+     font-family: "Alegreya", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 32px;
+}
+.text{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 80px;
+    background-color: #F8F8F8;
+    height: 290px;
+    padding: 0 260px;
+}
+.pp{
+   
+    padding-top: 90px;
+}
+a{
+    font-family: "Alegreya", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  text-decoration: none;
+  font-size: 18px;
+  color: #6f6b6b;
+}
+a:hover{
+    color: #353330;
+    transition: .5s;
+}
+.card1{
+    width: 350px;
+    border: 1px solid rgb(223, 218, 218);
+
+  margin-top: 50px;
+ padding-bottom: 20px;
+ margin-left: 25px;
+  
+}
+span{
+    color: 
+rgb(170, 170, 170);
+font-size: 13px;
+ font-family: "Alegreya Sans", sans-serif;
+ 
+}
+h6{
+font-size: 17px;
+       font-family: "Alegreya", serif;
+
+  
+
+}
+p{
+    line-height: 33px;
+    color: rgb(104, 104, 104);
+}
+.text2{
+    margin-left: 20px;
+}
+.cards{
+  display: flex;
+  flex-wrap: wrap;
+  padding-left: 240px;
+  width: 60%;
+  
+}
+.card1 img {
+  width: 100%; 
+  height: 300px;
+}
+.card1 {
+  width: 350px;
+  background-color: #fff;
+  
+}
+.container{
+   display: flex;
+}
+
+input{
+    width:400px;
+    height: 40px;
+    margin-top: 50px;
+    
+}
+input[type="text"]{
+    padding-left: 10px;
+}
+.links a{
+    display: block;
+    margin-top: 20px;
+}
+.links{
+     border: 1px solid rgb(241, 240, 240);
+
+}
+.card11{
+     width: 405px;
+    border: 1px solid rgb(223, 218, 218);
+
+  margin-top: 50px;
+ padding-bottom: 20px;
+ margin-left:262px;
+padding-left: 20px;
+padding-bottom: 50px;
+margin-bottom: 50px;
+  
+}
+.for-footer{
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 1200px;
+margin-left: 80px;
+padding: 40px 20px;
+ margin: 0 auto;
+
+}
+
+.for-footer p{
+width: 270px;
+  font-family: "Alegreya Sans", sans-serif;
+
+  color: rgb(150, 150, 150);
+  line-height: 1.7;
+  letter-spacing: .5px;
+  margin-bottom: 20px;
+  text-align: left;
+
+}
+.for-footer ul {
+list-style: none; 
+  padding: 0;
+  margin: 0;
+  width: 270px;
+  
+}
+.for-footer ul li {
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 0.95rem;
+  color: rgb(150, 150, 150);
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* الخط الفاصل الفاتح */
+  display: flex;
+  align-items: center;
+  
+  gap:50 ;
+}
+
+.for-footer h2{
+  color: #ffffff;
+  font-size: 1.3rem;
+  font-weight: normal;
+  margin-bottom: 30px;
+  margin-top: 20px;
+  text-align: left;
+}
+.divfoo{
+  text-align: center;
+}
+.hi{
+  color: rgb(150, 150, 150);
+}
+.hi:hover{
+  color: white;
+}
+
+
+footer{
+  background-color: #3b3732; 
+  color: #fffefd; 
+ 
+}
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  background-color: #3b3732; /* لون الخلفية */
+  color: #a8a299; /* لون النص */
+  max-width: 350px;
+}
+
+.contact-list li {
+  display: flex;
+  align-items: flex-start;
+  padding: 16px 0;
+  border-bottom: 1px solid #4a453f; /* الخط الفاصل */
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.contact-list .icon {
+  margin-right: 15px;
+  font-size: 1.1rem;
+  color: #a8a299; 
+ 
+  width: 20px;
+  text-align: center;
+}
+.divfooo{
+  margin-left: 52px;
+}
+li .red{
+margin: auto;
+}
+footer img{
+  filter: brightness(0) invert(1);
+ 
+}
+
+.social-icons {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+ padding-left: 660px;
+ padding-bottom: 50px;
+}
+.why-our h2{
+    font-size: 30px;
+    font-family: "Alegreya", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.social-icons a {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #4a4643; 
+  color: #a09d9a;           
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 18px;
+  transition: all 0.3s ease; 
+}
+
+
+.social-icons a.facebook:hover {
+  background-color: #1877f2;
+  color: #ffffff;
+}
+
+.social-icons a.google:hover {
+  background-color: #e04b39;
+  color: #ffffff;
+}
+
+.social-icons a.linkedin:hover {
+  background-color: #0a66c2;
+  color: #ffffff;
+}
+
+.social-icons a.twitter:hover {
+  background-color: #1da1f2;
+  color: #ffffff;
+}
+.foo{
+  background-color: #353330;
+ 
+}
+.foo img{
+  padding-top: 50px;
+   padding-left: 580px;
+}
+.foo p{
+    text-align: center;
+  margin-top: 10px;
+  margin-bottom: 25px;
+}

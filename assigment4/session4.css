@@ -1,0 +1,472 @@
+* {
+    margin: 0;
+    padding: 0;
+
+  
+}
+body{
+  
+}
+
+.header{
+    display: flex;
+    text-align: center;
+justify-content: space-between;
+background-color:#2d261c84;
+height: 70px; ;
+align-items: center;
+padding-left: 100px;
+
+
+}
+.linkat {
+display: flex;
+gap:70px;
+margin-right: 60px;
+ margin-top: 25px;
+}
+.back{
+  background-image: url(images/4.jpg );
+  height:110vh ;
+background-size: cover;
+position: relative;
+background-position: center;
+ filter: brightness(0.85);
+
+
+}
+a{
+  text-decoration: none   ;
+  color: white;
+
+ 
+}
+a:hover{  
+       color: #dbc08e;
+}
+.text {
+  text-align: center;
+  position: absolute;
+  left: 50%;
+top: 50%;
+  transform: translate(-50%,-50%);
+ 
+ p
+{ 
+  color: white;
+  line-height: 45px ;
+   font-size: 25px;
+   
+ }
+ .hight{
+    line-height: 42px ;
+   
+ }
+
+}
+.fre{
+   font-family: "Alegreya", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  color: white;
+  font-size: 76px;
+line-height: 91px ;
+
+}
+.wel{
+  filter: brightness(1);
+  font-size: 22px;
+  color: white;
+}
+
+button{
+
+  padding: 10px 18px;
+    border: none;
+    cursor: pointer;
+}
+.but1{
+    background-color: #dbc08e;
+     font-family: "Alegreya Sans", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 22px;
+   Width:125.075px;
+height: 55.3px;
+border-radius: 4px;
+color: white;
+
+}
+.but2:hover{
+  background-color: white;
+  color: black;
+ transition: .2s;
+}
+.but1:hover{
+  background-color: white;
+  color: black;
+   transition: .3s;
+}
+.but2{
+  font-family: "Alegreya Sans", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 22px;
+  Width:125.075px;
+height: 55.3px;
+border-radius: 4px;
+border: 2px solid white;
+background-color:transparent;
+color: white;
+
+}
+.finsh{
+
+ padding: 50px;
+  margin: 50px;
+  display: flex;
+gap: 100px;
+  text-align: left;
+}
+.finsh p{
+  margin-top: 15px;
+  line-height: 32px;
+font-size: 17px;
+  font-family: "Alegreya Sans", sans-serif;
+
+  font-style: normal;
+
+  color: rgb(104, 104, 104);
+
+}
+.finsh h2{
+  margin-bottom: 30px;
+}
+
+.icon-circle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: 2px solid #ddd; /* الدائرة الرفيعة حوالين الأيقونة */
+    border-radius: 50%;     /* عشان تخليها دائرية الشكل */
+    color: #8b6b3e;         /* لون الأيقونة البني الجميل اللي في التصميم */
+    font-size: 20px;        /* حجم الأيقونة جوا الدائرة */
+    margin-right: 15px;
+        margin-top: 10px;
+   
+}
+ 
+
+.finsh h2{
+ font-family: 'Playfair Display', serif;
+ font-size: 35px;
+}
+.header img{
+  filter: brightness(0) invert(1);
+  margin-top: 25px;
+ 
+}
+.mm{
+  margin-top: 101px;
+}
+.num2{
+padding : 50px;
+padding-left: 170px;
+  display: flex;
+gap: 100px;
+  
+  line-height: 32px;
+  background-color: #F8F8F8;
+}
+.num2 p{
+  color:rgb(104, 104, 104);
+  margin-top:  36px; ;
+  font-size: 18px;
+  font-family: "Alegreya Sans", sans-serif;
+letter-spacing: .5px;
+  font-style: normal;
+
+}
+.num2 h2{
+  font-family: "Alegreya", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 32px;
+}
+section{
+  text-align: center;
+  margin-top: 90px;
+
+}
+section p{
+  margin-top: 36px;
+  color:rgb(104, 104, 104);
+  margin-bottom: 80px;
+}
+section h2{
+  font-family: "Alegreya", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 32px;
+}
+.for-img {
+  gap: 20px;
+  display: flex;
+  margin-left: 15px;
+
+}
+.for-img h3{
+  margin-top: 40px ;
+   font-family: "Alegreya", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 22px;
+}
+.for-img p{
+
+margin-left: 70px;
+margin-right: 70px;
+line-height: 32px;
+ color:rgb(104, 104, 104);
+   font-size: 17px;
+    font-family: "Alegreya", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-family: sans-serif;
+  color: #555;
+}
+
+/* التنسيق الخاص بالدائرة الذهبية/البنية */
+.icon-box {
+  width: 45px;
+  height: 45px;
+  background-color: #9A7B4F; /* درجة اللون التقريبية */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff; /* لون الأيقونة أبيض */
+  font-size: 18px;
+  flex-shrink: 0;
+}
+.location{
+  display: flex;
+  gap: 50px;
+  justify-content: space-between;
+padding:50px ;
+   background-color: #F8F8F8;
+}
+.layout p{
+line-height: 32px;
+ color:rgb(104, 104, 104);
+  margin-top:  36px; 
+  font-size: 18px;
+  font-family: "Alegreya Sans", sans-serif;
+letter-spacing: .5px;
+  font-style: normal;
+
+  margin-bottom: 25px;
+
+}
+.layout span{
+  color:rgb(104, 104, 104);
+   
+}
+.layout{
+padding-left:88px ;
+}
+.layout h2{
+  margin-top: 100px;
+  font-size: 32px;
+    font-family: "Alegreya", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+iframe{
+    margin-top: 100px;
+    width: 550px;
+height: 500px;
+}
+.for-footer{
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 1200px;
+margin-left: 80px;
+padding: 40px 20px;
+ margin: 0 auto;
+
+}
+
+.for-footer p{
+width: 270px;
+  font-family: "Alegreya Sans", sans-serif;
+
+  color: rgb(150, 150, 150);
+  line-height: 1.7;
+  letter-spacing: .5px;
+  margin-bottom: 20px;
+  text-align: left;
+
+}
+.for-footer ul {
+list-style: none; 
+  padding: 0;
+  margin: 0;
+  width: 270px;
+  
+}
+.for-footer ul li {
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 0.95rem;
+  color: rgb(150, 150, 150);
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* الخط الفاصل الفاتح */
+  display: flex;
+  align-items: center;
+  
+  gap:50 ;
+}
+
+.for-footer h2{
+  color: #ffffff;
+  font-size: 1.3rem;
+  font-weight: normal;
+  margin-bottom: 30px;
+  margin-top: 20px;
+  text-align: left;
+}
+.divfoo{
+  text-align: center;
+}
+.hi{
+  color: rgb(150, 150, 150);
+}
+.hi:hover{
+  color: white;
+}
+
+
+footer{
+  background-color: #3b3732; 
+  color: #fffefd; 
+ 
+}
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  background-color: #3b3732; /* لون الخلفية */
+  color: #a8a299; /* لون النص */
+  max-width: 350px;
+}
+
+.contact-list li {
+  display: flex;
+  align-items: flex-start;
+  padding: 16px 0;
+  border-bottom: 1px solid #4a453f; /* الخط الفاصل */
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.contact-list .icon {
+  margin-right: 15px;
+  font-size: 1.1rem;
+  color: #a8a299; 
+ 
+  width: 20px;
+  text-align: center;
+}
+.divfooo{
+  margin-left: 52px;
+}
+li .red{
+margin: auto;
+}
+footer img{
+  filter: brightness(0) invert(1);
+}
+
+.social-icons {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+ padding-left: 663px;
+ padding-bottom: 50px;
+}
+
+
+.social-icons a {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #4a4643; 
+  color: #a09d9a;           
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 18px;
+  transition: all 0.3s ease; 
+}
+
+
+.social-icons a.facebook:hover {
+  background-color: #1877f2;
+  color: #ffffff;
+}
+
+.social-icons a.google:hover {
+  background-color: #e04b39;
+  color: #ffffff;
+}
+
+.social-icons a.linkedin:hover {
+  background-color: #0a66c2;
+  color: #ffffff;
+}
+
+.social-icons a.twitter:hover {
+  background-color: #1da1f2;
+  color: #ffffff;
+}
+.foo{
+  background-color: #353330;
+ 
+}
+.foo img{
+  padding-top: 50px;
+
+}
+.foo p{
+  margin-top: 10px;
+  margin-bottom: 25px;
+}
+
+
+
+
+
+

@@ -1,0 +1,45 @@
+.parent{display: flex;
+background-color: aqua;
+width: 1000px;
+background-color: beige;
+
+}
+.child{
+    width: 10%;
+}
+.child-1{
+    background-color: brown;
+    flex-grow: 1;
+    /* لو مساحه الاب اكبر من الابناء بعملها */
+    /* flex-shrink: 1; */
+    flex-shrink: 2;
+    /* انما دي بعملها لو مساحه الاب اصغر  */
+
+   /* align-items: baseline; */
+   /* بيخلي الكلام كلو يبقي علي نفس السطر هتي لو الحجم مختلف  */
+}
+.child-2{
+    background-color: rgb(209, 244, 9);
+   /* flex-basis: ; دي هي هي العرض و بستخدمها مع flex  */
+   /* flex-basis اقوي من width هتي لو مكتوبه بعدها  */
+   /* ------------------------------------------------------ */
+}
+.child-3{
+    background-color: rgb(13, 224, 83);
+   flex-grow: 2;
+   /* align-self: دي علشان اتحكم في عنصر واحد مش اتحكم في كلو ; */
+
+}
+.child-4{
+    background-color: rgb(19, 208, 211);
+    flex-grow: 2;
+   
+}
+.child-5{
+    background-color: rgb(3, 70, 97);
+   
+}
+.child-6{
+    background-color: brown;
+   
+}

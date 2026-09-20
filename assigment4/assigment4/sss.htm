@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <!-- أهم سطر عشان الموبايل يشوف الموقع صح -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مثال حي للفرق مع وبدون Media Query</title>
+    <style>
+        /* 1. الأساسيات */
+        * { box-sizing: border-box; }
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            background-color: #eee;
+        }
+
+        /* 2. الحاوية العامة */
+        .container {
+            width: 90%;
+            max-width: 960px;
+            margin: 0 auto;
+            overflow: auto; /* لإصلاح مشكلة الـ float */
+            background-color: white;
+            padding: 20px;
+        }
+
+        /* 3. الهيدر والقائمة (ثابتين) */
+        .main-header {
+            background-color: #333;
+            color: white;
+            padding: 10px 0;
+            text-align: center;
+        }
+        
+        .nav-list {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0 0 0;
+            text-align: center;
+        }
+        
+        .nav-list li {
+            display: inline-block;
+            margin: 0 10px;
+        }
+
+        /* 4. الأعمدة (شغل الميديا كويري هنا) */
+        /* هنعمل تصميم عمودين جنب بعض في الشاشات الكبيرة */
+        .col {
+            float: right; /* بيخليهم يجوا جنب بعض */
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+
+        .col-main {
+            width: 65%; /* العمود الرئيسي بياخد 65% */
+            background-color: #e2e6ea;
+            border: 1px solid #ddd;
+        }
+
+        .col-sidebar {
+            width: 30%; /* الشريط الجانبي بياخد 30% */
+            margin-right: 5%; /* مسافة بين العمودين */
+            background-color: #ffeeba;
+            border: 1px solid #dfc684;
+        }
+
+        .footer {
+            clear: both; /* بيمسح تأثير الـ float */
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        /* =========================================================
+           🔥 هُنا السحر! Media Query اللي لو حذفتها، الموقع هينهار ع الموبايل 🔥
+           ========================================================= */
+        @media (max-width: 768px) {
+            /* على الموبايل، بنلغي الـ float ونخلي العناصر تاخد العرض الكامل */
+            .col {
+                float: none;      /* بيلغي التوزيع جنب بعض */
+                width: 100%;      /* بيخلي العنصر ياخد الشاشة كلها */
+                margin-right: 0;  /* بيلغي المسافات الجانبية */
+            }
+            
+            .nav-list li {
+                display: block;   /* بيخلي القائمة تحت بعض بدل جنب بعض */
+                margin: 5px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="main-header">
+        <h1>موقعي القديم</h1>
+        <ul class="nav-list">
+            <li><a href="#" style="color:white; text-decoration:none;">الرئيسية</a></li>
+            <li><a href="#" style="color:white; text-decoration:none;">عننا</a></li>
+            <li><a href="#" style="color:white; text-decoration:none;">اتصل بنا</a></li>
+        </ul>
+    </header>
+
+    <div class="container">
+        <div class="col col-main">
+            <h2>العمود الرئيسي</h2>
+            <p>هذا هو المحتوى الأساسي للموقع. في الشاشات الكبيرة ستجد هذا العمود على اليمين والشريط الجانبي على اليسار.</p>
+            <p>جرب تصغير نافذة المتصفح الآن وستلاحظ أن الأعمدة ستصبح فوق بعضها البعض بفضل الـ Media Query الموجودة في الـ CSS.</p>
+        </div>
+        
+        <div class="col col-sidebar">
+            <h3>الشريط الجانبي</h3>
+            <p>روابط إعلانية، معلومات جانبية، أو قوائم إضافية.</p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        حقوق النشر محفوظة 2023
+    </footer>
+
+</body>
+</html>
